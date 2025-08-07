@@ -2,5 +2,9 @@ C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_
 C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/SystemMonitor_qmlimportscan.dir
 C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
 C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
 C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/SystemMonitor_autogen_timestamp_deps.dir
 C:/Users/cenkk/Documents/Qt_Projects/SystemMonitor/clean_build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/SystemMonitor_autogen.dir

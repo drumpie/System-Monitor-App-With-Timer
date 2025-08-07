@@ -24,6 +24,18 @@ target_link_libraries(${PROJECT_NAME}
     PRIVATE Qt6::Quick
 )
 
+target_link_libraries(${PROJECT_NAME}
+    PUBLIC
+    Qt::Gui
+    Qt::Qml
+)
+
 set_target_properties(${PROJECT_NAME} PROPERTIES
     WIN32_EXECUTABLE ON
+)
+
+install(TARGETS ${PROJECT_NAME}
+    BUNDLE DESTINATION ${CMAKE_INSTALL_BINDIR}
+    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
